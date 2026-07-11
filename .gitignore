@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+app.log
+app-error.log
+attendance.csv
